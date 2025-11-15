@@ -4,24 +4,21 @@
 
 **Building Intelligent Distributed Systems**
 
-[![GitHub followers](https://img.shields.io/github/followers/magnifimind?style=social)](https://github.com/magnifimind)
-
-![Magnifimind](./images/magnifiMind.jpg)
-![David Alexander English](images/daveEnglish.png)
-
 <table>
 <tr>
 <td>
-![David Alexander English](images/magnifiMind.jpg)
+<img src="images/magnifiMind.jpg" alt="Magnifimind" width="200">
 </td>
 <td>
 &nbsp;is...&nbsp;
 </td>
 <td>
-![David Alexander English](images/daveEnglish.png)
+<img src="images/daveEnglish.png" alt="David Alexander English" width="200">
 </td>
 </tr>
 </table>
+
+[![GitHub followers](https://img.shields.io/github/followers/magnifimind?style=social)](https://github.com/magnifimind)
 
 </div>
 
