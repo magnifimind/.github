@@ -6,6 +6,23 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/magnifimind?style=social)](https://github.com/magnifimind)
 
+![Magnifimind](./images/magnifiMind.jpg)
+![David Alexander English](images/daveEnglish.png)
+
+<table>
+<tr>
+<td>
+![David Alexander English](images/magnifiMind.jpg)
+</td>
+<td>
+&nbsp;is...&nbsp;
+</td>
+<td>
+![David Alexander English](images/daveEnglish.png)
+</td>
+</tr>
+</table>
+
 </div>
 
 ---
@@ -27,15 +44,6 @@ Go command line utility example: recreation of find with .gitignore type filteri
 **Tech:** Go, Kubernetes, client-go
 
 </td>
-<td width="33%" valign="top">
-
-### [redis-postgres-cache](https://github.com/magnifimind/redis-postgres-cache)
-Production-ready distributed read/write though cache implementations using Redis,
-PostgreSQL, with a ranking example.
-
-**Tech:** Go, Redis, PostgreSQL
-
-</td>
 <td width="34%" valign="top">
 
 ### [k8s-leader-pattern](https://github.com/magnifimind/k8s-leader-pattern)
@@ -45,6 +53,15 @@ remain on standby. If the active leader fails, one of the standbys automatically
 acquires the lease and takes over within seconds, ensuring continuous operation without
 duplicate work.
 **Tech:** Go, K8S etcd
+
+</td>
+<td width="33%" valign="top">
+
+### [redis-postgres-cache](https://github.com/magnifimind/redis-postgres-cache)
+Production-ready distributed read/write though cache implementations using Redis,
+PostgreSQL, with a ranking example.
+
+**Tech:** Go, Redis, PostgreSQL
 
 </td>
 </tr>
@@ -62,8 +79,7 @@ duplicate work.
 ```go
 stack := []string{
     "Go", "Kubernetes", "Docker",
-    "PostgreSQL", "Redis", "etcd",
-    "Prometheus", "Grafana",
+    "PostgreSQL", "Redis", "etcd"
 }
 ```
 
