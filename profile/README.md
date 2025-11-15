@@ -4,7 +4,6 @@
 
 **Building Intelligent Distributed Systems**
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/magnifimind?style=social)](https://twitter.com/magnifimind)
 [![GitHub followers](https://img.shields.io/github/followers/magnifimind?style=social)](https://github.com/magnifimind)
 
 </div>
@@ -13,26 +12,39 @@
 
 ## 👋 Welcome
 
-We're building the next generation of distributed systems and platform engineering tools. Our focus is on production-ready patterns for Kubernetes, Go, and cloud-native infrastructure.
+We're building the next generation of distributed systems and platform engineering tools.
+The focus is on production-ready patterns for Kubernetes, Go, and cloud-native infrastructure.
 
 ## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="33%" valign="top">
 
-### [k8s-leader-pattern](https://github.com/magnifimind/k8s-leader-pattern)
-Complete implementation of leader election patterns for Kubernetes controllers with graceful failover and distributed coordination.
+### [go-tools](https://github.com/magnifimind/go-tools)
+Go command line utility example: recreation of find with .gitignore type filtering.
 
 **Tech:** Go, Kubernetes, client-go
 
 </td>
-<td width="50%">
+<td width="33%" valign="top">
 
-### [distributed-locks](https://github.com/magnifimind/distributed-locks)
-Production-ready distributed locking implementations using Redis, etcd, PostgreSQL, and DynamoDB with comprehensive examples.
+### [redis-postgres-cache](https://github.com/magnifimind/redis-postgres-cache)
+Production-ready distributed read/write though cache implementations using Redis,
+PostgreSQL, with a ranking example.
 
 **Tech:** Go, Redis, PostgreSQL
+
+</td>
+<td width="34%" valign="top">
+
+### [k8s-leader-pattern](https://github.com/magnifimind/k8s-leader-pattern)
+A high-availability Kubernetes controller using leader election. Multiple pod replicas
+run simultaneously, but only one actively reconciles resources at a time. The others
+remain on standby. If the active leader fails, one of the standbys automatically
+acquires the lease and takes over within seconds, ensuring continuous operation without
+duplicate work.
+**Tech:** Go, K8S etcd
 
 </td>
 </tr>
@@ -67,9 +79,7 @@ We welcome contributions! Check out our [contributing guidelines](https://github
 
 ## 📫 Get in Touch
 
-- 💼 **Professional inquiries:** [hello@magnifimind.dev](mailto:hello@magnifimind.dev)
-- 🐦 **Twitter:** [@magnifimind](https://twitter.com/magnifimind)
-- 💬 **Discussions:** [GitHub Discussions](https://github.com/orgs/magnifimind/discussions)
+- 💼 **Professional inquiries:** [davealexenglish@gmail.com](mailto:davealexenglish@gmail.com)
 
 ---
 
