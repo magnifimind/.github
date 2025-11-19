@@ -31,38 +31,8 @@ The focus is on production-ready patterns for Kubernetes, Go, and cloud-native i
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="33%" valign="top">
+See [Public Respositories](https://github.com/orgs/magnifimind/repositories)
 
-### [go-tools](https://github.com/magnifimind/go-tools)
-Go command line utility example: recreation of find with .gitignore type filtering.
-
-**Tech:** Go, Kubernetes, client-go
-
-</td>
-<td width="34%" valign="top">
-
-### [k8s-leader-pattern](https://github.com/magnifimind/k8s-leader-pattern)
-A high-availability Kubernetes controller using leader election. Multiple pod replicas
-run simultaneously, but only one actively reconciles resources at a time. The others
-remain on standby. If the active leader fails, one of the standbys automatically
-acquires the lease and takes over within seconds, ensuring continuous operation without
-duplicate work.
-**Tech:** Go, K8S etcd
-
-</td>
-<td width="33%" valign="top">
-
-### [redis-postgres-cache](https://github.com/magnifimind/redis-postgres-cache)
-Production-ready distributed read/write though cache implementations using Redis,
-PostgreSQL, with a ranking example.
-
-**Tech:** Go, Redis, PostgreSQL
-
-</td>
-</tr>
-</table>
 
 ## 💼 What We Work On
 
@@ -75,18 +45,14 @@ PostgreSQL, with a ranking example.
 
 ```go
 stack := []string{
-    "Go", "Kubernetes", "Docker",
-    "PostgreSQL", "Redis", "etcd"
+    "Go", "Java", "Kubernetes",
+	"Docker", "React",
+    "PostgreSQL", "Redis", "etcd",
+    "Prometheus", "Grafana"
 }
 ```
 
-## 📚 Resources
-
-- **[Blog](https://magnifimind.dev/blog)** - Deep dives into distributed systems
-- **[Docs](https://docs.magnifimind.dev)** - Comprehensive guides and tutorials
-- **[Examples](https://github.com/magnifimind/examples)** - Code samples and patterns
-
-## 🤝 Contributing
+## 🤝 Contributing"Prometheus", "Grafana"
 
 We welcome contributions! Check out our [contributing guidelines](https://github.com/magnifimind/.github/blob/main/CONTRIBUTING.md) and [code of conduct](https://github.com/magnifimind/.github/blob/main/CODE_OF_CONDUCT.md).
 
